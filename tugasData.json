@@ -1,0 +1,54 @@
+{
+  "Senin": {
+    "PKN": [
+      {"title":"Mengisi penilaian diri","desc":"Tanya di grup","deadline":"2026-02-09","important":true}
+    ],
+    "B Indo": [],
+    "PJOK": [
+      {"title":"Menjawab asesmen","desc":"","deadline":"2026-02-09","important":false}
+    ],
+    "Ekonomi": []
+  },
+  "Selasa": {
+    "B Ing": [
+      {"title":"Mencatat","desc":"Minta di grup","deadline":"2026-02-10","important":false}
+    ],
+    "Geografi": [],
+    "Prakarya": [
+      {"title":"Mencatat","desc":"Enci sudah kirim di grup","deadline":"2026-02-10","important":false}
+    ],
+    "MTK": []
+  },
+  "Rabu": {
+    "Fisika": [
+      {"title":"Soal","desc":"Khusus yang tidak sekolah hari Jumat","deadline":"2026-02-10","important":false}
+    ],
+    "Kimia": [
+      {"title":"Buku","desc":"Dikumpulkan","deadline":"2026-02-10","important":false}
+    ],
+    "Sosiologi": [],
+    "Biologi": [
+      {"title":"Catatan","desc":"Di grup","deadline":"2026-02-10","important":false}
+    ],
+    "Agama": [
+      {"title":"Kelompok","desc":"","deadline":"2026-02-10","important":false}
+    ]
+  },
+  "Kamis": {
+    "Sejarah": [],
+    "Informatika": [],
+    "MTK": [],
+    "PJOK": [],
+    "B Indo": [],
+    "Ekonomi": [],
+    "Geografi": []
+  },
+  "Jumat": {
+    "Kimia": [],
+    "Fisika": [],
+    "Sosiologi": [],
+    "Biologi": [],
+    "Agama": [],
+    "Sejarah": []
+  }
+}
